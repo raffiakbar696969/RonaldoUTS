@@ -1,0 +1,61 @@
+.jumbotron {
+  background-color: #0b7664;
+  padding-top: 5rem;
+}
+
+.display-4 {
+  text-align: center;
+  font-style: italic;
+  font-size: 70px;
+}
+
+.lead {
+  font-size: 29px;
+}
+
+section {
+  padding-top: 6rem;
+}
+
+.col-md {
+  color: white;
+  text-align: justify;
+  background-color: #ae150f;
+  font-style: italic;
+  border: 8px solid;
+  border-color: #0b7664;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.card {
+  border: 5px solid;
+  border-color: #ae150f;
+}
+
+
+.clock {
+  border: 1px solid #606060;
+  color: white;
+  padding: 40px;
+  border-radius: 10px;
+  background-color: #222222;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+#Date {
+  font-size:  20px !important;
+  text-align: center;
+}
+
+.clock ul{
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  font-size: 90px;
+  gap: 15px;
+}
